@@ -19,6 +19,10 @@ Everything runs on your machine. No internet connection needed after first model
 
 ---
 
+## Images
+<img src="images/img-1.png" width="700">
+
+---
 ## Setup (One Time)
 
 ### 1. Install Python dependencies
