@@ -126,9 +126,22 @@ del .rag_index.pkl        # Windows
 rm .rag_index.pkl         # Mac/Linux
 ```
 
+---
 
+## Project Structure
 
+```
+your-folder/
+├── rag_chatbot.py           ← main script
+├── requirements.txt         ← dependencies
+├── README.md                ← this file
+├── company_knowledge_base.txt  ← sample document
+├── your_manual.pdf          ← add your documents here
+├── your_policy.docx         ← add your documents here
+└── .rag_index.pkl           ← auto-generated index cache
+```
 
+---
 
 ## Troubleshooting
 

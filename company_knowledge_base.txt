@@ -1,0 +1,49 @@
+ACME Corp — Customer Support Knowledge Base
+==========================================
+
+## Return Policy
+
+Customers may return any product within 30 days of purchase for a full refund.
+Items must be unused, in original packaging, and accompanied by a valid receipt.
+To start a return, visit our website at returns.acmecorp.com or call 1-800-ACME-123.
+Refunds are processed within 5-7 business days after we receive the item.
+Sale items are final sale and cannot be returned.
+Gift cards are non-refundable.
+
+## Shipping
+
+Standard shipping takes 5-7 business days and costs $4.99.
+Express shipping (2-3 days) costs $12.99.
+Overnight shipping costs $24.99 and is available for orders placed before 2 PM.
+Free standard shipping is available on orders over $50.
+We ship to all 50 US states and select international destinations.
+International orders may be subject to customs duties and taxes.
+
+## Product Warranty
+
+All ACME products come with a 1-year limited warranty against manufacturing defects.
+The warranty does not cover accidental damage, water damage, or normal wear and tear.
+To file a warranty claim, email warranty@acmecorp.com with your order number and photos.
+Extended warranty plans (2-year and 3-year) are available at checkout for an additional fee.
+
+## Account & Billing
+
+You can update your payment method by logging into your account at acmecorp.com.
+ACME accepts Visa, MasterCard, American Express, PayPal, and Apple Pay.
+If your card was declined, check that the billing address matches your card records.
+For billing disputes, contact billing@acmecorp.com within 60 days of the charge.
+
+## Password & Login Issues
+
+If you forgot your password, click "Forgot Password" on the login page.
+A reset link will be emailed to the address on your account within 2 minutes.
+Check your spam folder if you do not receive the email.
+After 5 failed login attempts, your account will be locked for 15 minutes.
+For persistent login issues, contact support@acmecorp.com.
+
+## Contact Support
+
+Phone: 1-800-ACME-123 (Mon–Fri, 9 AM – 6 PM EST)
+Email: support@acmecorp.com (response within 24 hours)
+Live chat: available on our website during business hours.
+Support tickets are tracked and typically resolved within 48 hours.
