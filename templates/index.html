@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+<!-- ── Sidebar ──────────────────────────────────────────────────────────── -->
+<aside class="sidebar">
+
+  <div class="sidebar-brand">
+    <span class="brand-dot"></span>
+    <span class="brand-label">Support<span class="brand-ai">AI</span></span>
+  </div>
+
+  <div class="sidebar-section">
+    <p class="sidebar-label">STATUS</p>
+    <div class="status-pill" id="statusPill">
+      <span class="status-indicator" id="statusDot"></span>
+      <span id="statusText">Initialising…</span>
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <p class="sidebar-label">DOCUMENTS</p>
+    <ul class="doc-list" id="docList">
+      {% for doc in documents %}
+      <li class="doc-item">
+        <span class="doc-icon">{% if doc.endswith('.pdf') %}⬡{% elif doc.endswith('.docx') %}⬢{% else %}⬟{% endif %}</span>
+        <span class="doc-name">{{ doc }}</span>
+      </li>
+      {% else %}
+      <li class="doc-item doc-empty">No documents found</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="sidebar-footer">
+    <button class="btn-reindex" id="btnReindex" onclick="reindex()">
+      ↺ Re-index Documents
+    </button>
+    <p class="sidebar-hint">
+      Drop .pdf / .docx / .txt files<br>in the app folder, then re-index.
+    </p>
+  </div>
+
+</aside>
+
+<!-- ── Main Chat ─────────────────────────────────────────────────────────── -->
+<main class="chat-main">
+
+  <!-- Header -->
+  <header class="chat-header">
+    <div class="chat-header-inner">
+      <span class="chat-title">Ask anything about your documents</span>
+      <button class="btn-clear" onclick="clearChat()" title="Clear conversation">✕ Clear</button>
+    </div>
+  </header>
+
+  <!-- Messages -->
+  <section class="chat-messages" id="chatMessages">
+    <div class="welcome-state" id="welcomeState">
+      <div class="welcome-icon">◈</div>
+      <h2 class="welcome-heading">How can I help you?</h2>
+      <p class="welcome-sub">Ask a question and I'll search your documents for the answer.</p>
+      <div class="example-chips" id="exampleChips">
+        <button class="chip" onclick="sendChip(this)">What is the return policy?</button>
+        <button class="chip" onclick="sendChip(this)">How long does shipping take?</button>
+        <button class="chip" onclick="sendChip(this)">How do I contact support?</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Input bar -->
+  <footer class="chat-input-bar">
+    <div class="input-wrap">
+      <textarea
+        id="userInput"
+        class="user-input"
+        placeholder="Type your question…"
+        rows="1"
+        onkeydown="handleKey(event)"
+        oninput="autoResize(this)"
+      ></textarea>
+      <button class="btn-send" id="btnSend" onclick="sendMessage()" aria-label="Send">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+    <p class="input-hint">Press <kbd>Enter</kbd> to send &nbsp;·&nbsp; <kbd>Shift+Enter</kbd> for new line</p>
+  </footer>
+
+</main>
+
+<!-- ── Source Modal ───────────────────────────────────────────────────────── -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <span class="modal-title">Source References</span>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
