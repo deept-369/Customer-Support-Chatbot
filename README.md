@@ -21,8 +21,8 @@ Everything runs on your machine. No internet connection needed after first model
 
 ## Images
 <img src="images/img-1.png">
-<img src="images/img-2.png" width="700">
-<img src="images/img-3.png" width="700">
+<img src="images/img-2.png" width="50%">
+<img src="images/img-3.png" width="50%">
 
 ---
 ## Setup (One Time)
